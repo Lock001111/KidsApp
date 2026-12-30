@@ -1,0 +1,6 @@
+{
+  "name": "Taman Ceria",
+  "description": "Game belajar anak interaktif usia 3–7 tahun berbasis offline (PWA) dalam Bahasa Indonesia: huruf, angka 1–100, bentuk & warna, membaca, kamus mini bilingual, pola, perbandingan, jam analog, lencana, dan kontrol orang tua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

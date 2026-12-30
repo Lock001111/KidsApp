@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Taman Ceria">
+  <rect width="512" height="512" rx="96" fill="#B6E6FC"/>
+  <circle cx="256" cy="212" r="78" fill="#FBBF24" stroke="#D97706" stroke-width="10"/>
+  <path d="M224 202c6-12 18-12 24 0M264 202c6-12 18-12 24 0" fill="none" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M236 226c12 14 28 14 40 0" fill="none" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M128 318a128 128 0 0 1 256 0" fill="none" stroke="#F43F5E" stroke-width="26" stroke-linecap="round"/>
+  <path d="M154 318a102 102 0 0 1 204 0" fill="none" stroke="#F59E0B" stroke-width="24" stroke-linecap="round"/>
+  <path d="M178 318a78 78 0 0 1 156 0" fill="none" stroke="#10B981" stroke-width="22" stroke-linecap="round"/>
+  <path d="M200 318a56 56 0 0 1 112 0" fill="none" stroke="#0EA5E9" stroke-width="20" stroke-linecap="round"/>
+  <rect x="108" y="310" width="92" height="92" rx="20" fill="#0EA5E9" stroke="#0369A1" stroke-width="8"/>
+  <polygon points="154,332 162,349 180,351 167,364 170,382 154,373 138,382 141,364 128,351 146,349" fill="#FFFFFF"/>
+  <rect x="210" y="310" width="92" height="92" rx="20" fill="#F43F5E" stroke="#BE123C" stroke-width="8"/>
+  <circle cx="256" cy="356" r="24" fill="#FFFFFF"/>
+  <rect x="312" y="310" width="92" height="92" rx="20" fill="#10B981" stroke="#047857" stroke-width="8"/>
+  <polygon points="358,332 384,380 332,380" fill="#FFFFFF"/>
+</svg>
